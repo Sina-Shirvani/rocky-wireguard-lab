@@ -2,6 +2,12 @@
 
 This lab uses a Windows client and one Rocky Linux 10.2 VM in VMware Workstation. It starts with PuTTY access to Rocky over WireGuard, then turns Rocky into a router for a private subnet inside the same VM. The completed setup was verified from Windows with an SSH login and a successful ping to the private endpoint.
 
+## Lab notes
+
+- [Bash command reference](./docs/bash-commands.md)
+- [Earlier RHCSA WireGuard session](./docs/rhcsa-wireguard-session.md)
+- [Troubleshooting and packet evidence](./docs/troubleshooting.md)
+
 ## Topology
 
 ```mermaid
